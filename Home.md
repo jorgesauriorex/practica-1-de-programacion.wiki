@@ -1,0 +1,2 @@
+Welcome to the practica-1-de-programacion wiki!
+https://www.google.com.mx/url?sa=i&url=https%3A%2F%2Frepository.jpostdb.org%2F&psig=AOvVaw3BX2yRf8HNAgj1OeLn0-Cg&ust=1581398370320000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJj-upmexucCFQAAAAAdAAAAABAD
